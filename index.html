@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+text-align: center;
+color: white;
+min-height: 100vh;
+}
+
+.container{
+padding: 40px 20px;
+}
+
+h1{
+font-size: 32px;
+margin-bottom: 30px;
+}
+
+button{
+padding: 14px 30px;
+font-size: 18px;
+border: none;
+border-radius: 30px;
+background: white;
+color: #ff4d6d;
+cursor: pointer;
+font-weight: bold;
+box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+transition: 0.3s;
+}
+
+button:hover{
+transform: scale(1.05);
+background: #ff4d6d;
+color: white;
+}
+
+#caption{
+display: none;
+font-size: 18px;
+margin-top: 30px;
+line-height: 1.6;
+background: rgba(255, 255, 255, 0.2);
+padding: 20px;
+border-radius: 15px;
+}
+
+.gallery{
+display: none;
+margin-top: 30px;
+}
+
+.gallery img{
+width: 90%;
+max-width: 300px;
+margin: 10px;
+border-radius: 15px;
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+border: 5px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1><i class="fa-solid fa-cake-candles"></i> Happy Birthday Mithila Apu</h1>
+
+    <button id="giftBtn" onclick="surprise()">
+        <i class="fa-solid fa-gift"></i> Open Surprise
+    </button>
+
+    <div id="caption">
+        Happy Birthday Mithila Apu 🎂🎉<br>
+        Allah tomar jibon bhore dik shukh, shanti ar onek success diye.<br>
+        Tomar sob shopno puron hok, ar sob somoy hashi khushi thako.<br>
+        Abar ar Amar Jan er torof teke wish you Happy Birthday🥰❤️<br>
+        Stay blessed always! 💖✨
+    </div>
+
+    <div class="gallery" id="photos">
+        <img src="https://unitycareerzone.wuaze.com/wp-content/uploads/2026/03/IMG-20260309-WA0006.jpg">
+        <img src="https://unitycareerzone.wuaze.com/wp-content/uploads/2026/03/IMG-20260309-WA0005-rotated.jpg">
+        <img src="https://unitycareerzone.wuaze.com/wp-content/uploads/2026/03/IMG-20260309-WA0004.jpg">
+    </div>
+</div>
+
+<audio id="music" loop preload="auto">
+    <source src="https://unitycareerzone.wuaze.com/wp-content/uploads/2026/03/Replying-to-_its_your_jerry24-naw😊_viral-_chamak20411-_fypシ-_foryoupage-_foryou-_unfreezemyaccountMP3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function surprise(){
+    var audio = document.getElementById("music");
+    var caption = document.getElementById("caption");
+    var photos = document.getElementById("photos");
+    var btn = document.getElementById("giftBtn");
+
+    // গান প্লে করার চেষ্টা
+    audio.play().then(() => {
+        console.log("Music started!");
+    }).catch(function(error) {
+        console.log("Audio play failed: ", error);
+    });
+
+    // লেখা ও ছবি দেখানো
+    caption.style.display = "block";
+    photos.style.display = "block";
+    
+    // বাটনটি লুকিয়ে ফেলা (ঐচ্ছিক, সুন্দর দেখায়)
+    btn.style.display = "none";
+}
+</script>
+
+</body>
+</html>
